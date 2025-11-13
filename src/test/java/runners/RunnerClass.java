@@ -1,0 +1,23 @@
+package runners;
+
+import io.cucumber.junit.Cucumber;
+import io.cucumber.junit.CucumberOptions;
+import org.junit.runner.RunWith;
+
+@RunWith(Cucumber.class)
+@CucumberOptions(
+        //features = "src/test/resources/features/login.feature",
+        features = "src/test/resources/features/",
+        glue = "steps",
+        dryRun = false,
+        //tags = "smoke",
+        //plugin = {"pretty","html:target/cucumber.html","json:target/cucumber.json"
+                //rerun plugin generates the txt file of all failed test cases
+                //,"rerun:target/failed.txt"
+        //}
+        plugin = {"pretty","html:target/cucumber.html",}
+
+)
+public class RunnerClass {
+
+}
